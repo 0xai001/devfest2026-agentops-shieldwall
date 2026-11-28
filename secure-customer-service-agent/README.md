@@ -1,5 +1,7 @@
 # **AgentOps: Operation ShieldWall — Securing & Observing AI Agents in Production**
 
+> **Upstream Workshop Attribution:** This codebase is cloned from [DivyaGe/devfest2026-agentops](https://github.com/DivyaGe/devfest2026-agentops) by **Divya Gehlot** (Google Developer Expert, Google Cloud) for **DevFest Singapore 2026**. See the root [README.md](../README.md) for a summary of the hands-on completion, dual-region routing fix, and fail-closed guardrail hardening added on top of the original workshop.
+
 **Based on Google Codelab:** [Build a Secure Agent with Model Armor and Identity](https://codelabs.developers.google.com/secure-customer-service-agent/instructions#0)  
 **Duration:** 75 Minutes (Immersive Hands-on Lab)   
 **Stack:** Google Cloud Shell, Agent Development Kit (ADK), Model Armor, BigQuery Remote MCP Server, Agent Identity, Vertex AI Agent Space, Cloud Trace
