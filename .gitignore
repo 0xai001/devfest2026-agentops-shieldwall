@@ -1,0 +1,22 @@
+# Environments & secrets
+.env
+*.env
+set_env.sh
+*credentials*.json
+*service-account*.json
+*.key
+
+# Python & virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+.idea/
+.vscode/
+*.bak
+agent_tmp*/
